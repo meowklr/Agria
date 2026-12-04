@@ -38,7 +38,7 @@ function getReactNativePersistence(storage: typeof AsyncStorage) {
     _removeListener(_key: string, _listener: (value: unknown) => void): void {}
   };
 
-  return Persistence;
+  return new Persistence();
 }
 
 const FB = {
